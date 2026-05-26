@@ -1,0 +1,185 @@
+{
+  "query": "High-signal AI agent revenue opportunities 2026",
+  "timestamp": "2026-05-26T17:46:01.556025Z",
+  "opportunities": [
+    {
+      "name": "MCP Server Marketplace Monetization",
+      "description": "Publish MCP servers to paid marketplaces (MCPize, SettleGrid, Smithery). Ecosystem has 12,770+ servers but <5% monetized. Revenue share 80-95%. Zero capital required.",
+      "sources": [
+        {
+          "name": "xpack-ai/XPack-MCP-Marketplace",
+          "url": "https://github.com/xpack-ai/XPack-MCP-Marketplace",
+          "stars": 164,
+          "description": "The world\u2019s first open-source MCP monetization platform, to quickly create and sell your own MCP server in just minutes. | XPack \u662f\u5168\u7403\u9996\u4e2a\u5f00\u6e90 MCP \u4ea4\u6613\u5e73\u53f0\uff0c\u5e2e\u52a9\u4f60\u572810\u5206\u949f\u5185\u5feb\u901f\u642d\u5efa\u81ea\u5df1\u7684 MCP \u5546\u5e97\u5e76\u7acb\u523b\u5f00\u59cb\u9500\u552e MCP \u670d\u52a1\u3002"
+        },
+        {
+          "name": "apify/actor-mcp-servers",
+          "url": "https://github.com/apify/actor-mcp-servers",
+          "stars": 19,
+          "description": "A curated collection of awesome MCP servers, published and monetized as Actors on Apify"
+        },
+        {
+          "name": "learnwithsumit/github-issue-tracker-mcpize",
+          "url": "https://github.com/learnwithsumit/github-issue-tracker-mcpize",
+          "stars": 8,
+          "description": "Build & Monetize Your First MCP Server (Model Context Protocol) | MCPize Tutorial"
+        }
+      ],
+      "scores": {
+        "search_volume_trend": 5,
+        "competition_density": 4,
+        "willingness_to_pay": 4,
+        "technical_feasibility": 5
+      },
+      "monetization_evidence": [
+        {
+          "company": "MCPize",
+          "evidence": "80% revenue share, 1,017 templates"
+        },
+        {
+          "company": "SettleGrid",
+          "evidence": "95% revenue share on free tier, per-call billing"
+        },
+        {
+          "company": "Smithery",
+          "evidence": "Hosted installs with monetization layer"
+        }
+      ],
+      "recommendation": "ADOPT \u2014 lowest barrier to first revenue, directly compatible with Hermes MCP infrastructure.",
+      "confidence": "HIGH"
+    },
+    {
+      "name": "AI Workflow Automation Consulting (B2B)",
+      "description": "Build and sell AI workflow automations for small businesses using n8n, Zapier, Make + LLM APIs. Rates $75-200/hr, retainers $500-2K/mo.",
+      "sources": [],
+      "scores": {
+        "search_volume_trend": 5,
+        "competition_density": 3,
+        "willingness_to_pay": 5,
+        "technical_feasibility": 4
+      },
+      "monetization_evidence": [
+        {
+          "company": "Upwork freelancers",
+          "evidence": "AI development searches +847% YoY, $75-200/hr"
+        },
+        {
+          "company": "Grey Journal",
+          "evidence": "$2K-15K project sizes, $500-2K/mo retainers"
+        }
+      ],
+      "recommendation": "ADOPT \u2014 high willingness-to-pay, existing landing page can pivot to this vertical.",
+      "confidence": "HIGH"
+    },
+    {
+      "name": "LLM API Arbitrage / Routing Gateway",
+      "description": "Route LLM requests to cheapest provider per model/token. Solo operators report $3K-15K/mo. Requires $50-200/mo API credits for volume testing.",
+      "sources": [
+        {
+          "name": "Portkey-AI/gateway",
+          "url": "https://github.com/Portkey-AI/gateway",
+          "stars": 11858,
+          "description": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API."
+        },
+        {
+          "name": "coaidev/coai",
+          "url": "https://github.com/coaidev/coai",
+          "stars": 9177,
+          "description": "\ud83d\ude80 Next Gen Multi-tenant AI One-Stop Solution. Builtin Admin & Billing System. Enterprise-Grade Unified LLM Gateway Support for 200+ Models And 35+ Providers, Load Balacing w/ Priority-base Routing, Cost Management, Chat Share, Cloud Sync, Credit/Subscription Billing, All File Parsing, Web Search, Built-in Model Cache."
+        },
+        {
+          "name": "lightseekorg/smg",
+          "url": "https://github.com/lightseekorg/smg",
+          "stars": 285,
+          "description": "Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across SGLang, vLLM, TRT-LLM, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, chat history, tokenization caching, Responses API, embeddings, WASM plugins, MCP, and multi-tenant auth."
+        }
+      ],
+      "scores": {
+        "search_volume_trend": 4,
+        "competition_density": 2,
+        "willingness_to_pay": 3,
+        "technical_feasibility": 3
+      },
+      "monetization_evidence": [
+        {
+          "company": "BetonAI case studies",
+          "evidence": "$3K-15K/mo solo operators"
+        },
+        {
+          "company": "PricePerToken",
+          "evidence": "300+ model pricing for margin calc"
+        }
+      ],
+      "recommendation": "EVALUATE \u2014 promising margins but requires capital for volume testing. Run 100-request benchmark first.",
+      "confidence": "MEDIUM"
+    },
+    {
+      "name": "AI Coding Agent Freelance Service",
+      "description": "Offer bug-fix and feature-implementation services powered by coding agents (Claude Code, Codex, OpenCode). Competitive market; needs portfolio.",
+      "sources": [],
+      "scores": {
+        "search_volume_trend": 5,
+        "competition_density": 1,
+        "willingness_to_pay": 4,
+        "technical_feasibility": 4
+      },
+      "monetization_evidence": [
+        {
+          "company": "Upwork",
+          "evidence": "AI dev searches +847% YoY, qualified freelancers +23% only"
+        }
+      ],
+      "recommendation": "PIVOT LATER \u2014 high demand but saturated. Use bakeoff results as portfolio first.",
+      "confidence": "MEDIUM"
+    },
+    {
+      "name": "AI Agent Directory / Curation SaaS",
+      "description": "Curated directory of AI agents with reviews, pricing, and integration guides. Market projected $52B by 2030. Low differentiation risk.",
+      "sources": [],
+      "scores": {
+        "search_volume_trend": 3,
+        "competition_density": 3,
+        "willingness_to_pay": 2,
+        "technical_feasibility": 4
+      },
+      "monetization_evidence": [
+        {
+          "company": "Zylos Research",
+          "evidence": "Salesforce $800M ARR from app marketplace model"
+        },
+        {
+          "company": "AI Magicx",
+          "evidence": "$7.8B \u2192 $52B by 2030, 43% CAGR"
+        }
+      ],
+      "recommendation": "REJECT FOR NOW \u2014 low willingness-to-pay evidence, high effort, unclear monetization path.",
+      "confidence": "LOW"
+    }
+  ],
+  "source_validation": [
+    {
+      "url": "https://github.com/xpack-ai/XPack-MCP-Marketplace",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/apify/actor-mcp-servers",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/learnwithsumit/github-issue-tracker-mcpize",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/Portkey-AI/gateway",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/coaidev/coai",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lightseekorg/smg",
+      "status": 200
+    }
+  ]
+}
